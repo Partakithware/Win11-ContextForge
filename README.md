@@ -14,11 +14,11 @@ Hide the clutter, reorder what stays, and forge your own entries, all from one f
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](#contributing)
 
 <!-- Optional: swap in live badges once the repo is public (replace YOUR_USERNAME) -->
-<!--
-[![Release](https://img.shields.io/github/v/release/YOUR_USERNAME/ContextForge?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/releases)
-[![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/ContextForge/total?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/releases)
-[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/ContextForge?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/stargazers)
--->
+
+[![Release](https://img.shields.io/github/v/release/Partakithware/ContextForge?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/releases)
+[![Downloads](https://img.shields.io/github/downloads/Partakithware/ContextForge/total?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/releases)
+[![Stars](https://img.shields.io/github/stars/Partakithware/ContextForge?style=for-the-badge)](https://github.com/YOUR_USERNAME/ContextForge/stargazers)
+
 
 </div>
 
@@ -71,9 +71,9 @@ without hand-editing the registry in `regedit`.
 
 It's a single native executable. No installer, no runtime, no background service.
 
-<!-- 📸 Add a screenshot here:
-<p align="center"><img src="docs/screenshot.png" alt="ContextForge screenshot" width="800"></p>
--->
+
+<p align="center"><img src="/Screenshot 2026-12-08 193628.png" alt="ContextForge screenshot" width="800"></p>
+
 
 ## Features
 
