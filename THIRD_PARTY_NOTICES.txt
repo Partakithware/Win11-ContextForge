@@ -8,6 +8,5 @@ Dear ImGui - MIT License
 
 Direct3D 11 / DXGI / Win32 / registry APIs - Windows SDK system APIs, no redistribution needed.
 
-Build tools only (not shipped in your binary): CMake (BSD-3), vcpkg (MIT), Ninja (Apache-2.0).
+Build tools only (not shipped in binary): CMake (BSD-3), vcpkg (MIT), Ninja (Apache-2.0).
 
-ContextForge's own source code (src/*) is yours: all rights reserved.
