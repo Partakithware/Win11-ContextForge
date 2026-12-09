@@ -15,9 +15,9 @@ Hide the clutter, reorder what stays, and forge your own entries, all from one f
 
 <!-- Optional: swap in live badges once the repo is public (replace YOUR_USERNAME) -->
 
-[![Release](https://img.shields.io/github/v/release/Partakithware/ContextForge?style=for-the-badge)](https://github.com/Partakithware/ContextForge/releases)
-[![Downloads](https://img.shields.io/github/downloads/Partakithware/ContextForge/total?style=for-the-badge)](https://github.com/Partakithware/ContextForge/releases)
-[![Stars](https://img.shields.io/github/stars/Partakithware/ContextForge?style=for-the-badge)](https://github.com/Partakithware/ContextForge/stargazers)
+[![Release](https://img.shields.io/github/v/release/Partakithware/Win11-ContextForge?style=for-the-badge)](https://github.com/Partakithware/Win11-ContextForge/releases)
+[![Downloads](https://img.shields.io/github/downloads/Partakithware/Win11-ContextForge/total?style=for-the-badge)](https://github.com/Partakithware/Win11-ContextForge/releases)
+[![Stars](https://img.shields.io/github/stars/Partakithware/Win11-ContextForge?style=for-the-badge)](https://github.com/Partakithware/Win11-ContextForge/stargazers)
 
 
 </div>
