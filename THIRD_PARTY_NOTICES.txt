@@ -1,0 +1,13 @@
+ContextForge third-party components
+===================================
+
+Dear ImGui - MIT License
+  Copyright (c) 2014-2025 Omar Cornut
+  Full license text: C:\vcpkg\installed\x64-windows\share\imgui\copyright
+  (the MIT license requires this notice to ship with binaries you distribute)
+
+Direct3D 11 / DXGI / Win32 / registry APIs - Windows SDK system APIs, no redistribution needed.
+
+Build tools only (not shipped in your binary): CMake (BSD-3), vcpkg (MIT), Ninja (Apache-2.0).
+
+ContextForge's own source code (src/*) is yours: all rights reserved.

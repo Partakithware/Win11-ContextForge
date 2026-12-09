@@ -1,0 +1,23 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/${presetName}",
+      "architecture": { "value": "x64", "strategy": "external" },
+      "toolchainFile": "C:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    { "name": "msvc",  "inherits": "base", "displayName": "MSVC x64",     "cacheVariables": { "CMAKE_CXX_COMPILER": "cl" } },
+    { "name": "clang", "inherits": "base", "displayName": "clang-cl x64", "cacheVariables": { "CMAKE_CXX_COMPILER": "clang-cl" } }
+  ],
+  "buildPresets": [
+    { "name": "msvc",  "configurePreset": "msvc" },
+    { "name": "clang", "configurePreset": "clang" }
+  ]
+}
